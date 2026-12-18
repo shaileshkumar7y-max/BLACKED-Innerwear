@@ -1,0 +1,254 @@
+[
+  {
+    "id": "everyday",
+    "name": "Everyday Set",
+    "category": "Women",
+    "price": 1890,
+    "colour": "Black",
+    "occasion": "Everyday comfort",
+    "fabric": "Cotton blend",
+    "img": "product0.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "bralette",
+    "name": "Soft Touch Bralette",
+    "category": "Women",
+    "price": 1190,
+    "colour": "Burgundy",
+    "occasion": "Soft cotton",
+    "fabric": "Cotton blend",
+    "img": "product1.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "brief",
+    "name": "Second-Skin Brief",
+    "category": "Women",
+    "price": 790,
+    "colour": "Black",
+    "occasion": "Everyday comfort",
+    "fabric": "Stretch cotton",
+    "img": "product2.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "boxer",
+    "name": "Everyday Boxer",
+    "category": "Men",
+    "price": 690,
+    "colour": "Black",
+    "occasion": "Soft cotton",
+    "fabric": "Cotton blend",
+    "img": "product3.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "mens",
+    "name": "Men’s Essentials Set",
+    "category": "Men",
+    "price": 1290,
+    "colour": "Burgundy",
+    "occasion": "Everyday comfort",
+    "fabric": "Cotton blend",
+    "img": "product4.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "active",
+    "name": "Move Active Set",
+    "category": "Activewear",
+    "price": 2190,
+    "colour": "Charcoal",
+    "occasion": "Sport & movement",
+    "fabric": "Performance blend",
+    "img": "product5.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "sol",
+    "name": "Sol One-Piece",
+    "category": "Swimwear",
+    "price": 2490,
+    "colour": "Black",
+    "occasion": "Sport & movement",
+    "fabric": "Stretch blend",
+    "img": "product6.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "sunday",
+    "name": "Sunday Lounge Set",
+    "category": "Nightwear",
+    "price": 2150,
+    "colour": "Burgundy",
+    "occasion": "Relaxing at home",
+    "fabric": "Satin blend",
+    "img": "product7.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "flow",
+    "name": "Flow Brief",
+    "category": "Period care",
+    "price": 990,
+    "colour": "Black",
+    "occasion": "Everyday comfort",
+    "fabric": "Absorbent layers",
+    "img": "product8.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "signature",
+    "name": "Black Lace Signature",
+    "category": "Women",
+    "price": 1690,
+    "colour": "Black",
+    "occasion": "Everyday comfort",
+    "fabric": "Lace detailing",
+    "img": "bu-newproduct-black-lace-detail-v4.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "pinklace",
+    "name": "Pink Lace Edit",
+    "category": "Women",
+    "price": 1590,
+    "colour": "Neutral",
+    "occasion": "Everyday comfort",
+    "fabric": "Lace detailing",
+    "img": "bu-newproduct-pink-lace-detail-v4.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "boutique",
+    "name": "New Lace Boutique",
+    "category": "Women",
+    "price": 1990,
+    "colour": "Neutral",
+    "occasion": "Everyday comfort",
+    "fabric": "Lace detailing",
+    "img": "bu-newproduct-new-lace-boutique-detail.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "comfort",
+    "name": "Comfort Edit",
+    "category": "Women",
+    "price": 990,
+    "colour": "Black",
+    "occasion": "Everyday comfort",
+    "fabric": "Soft-touch concept",
+    "img": "bu-newproduct-blxcked-comfort-detail.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  },
+  {
+    "id": "vanity",
+    "name": "Lace Vanity Collection",
+    "category": "Women",
+    "price": 2290,
+    "colour": "Neutral",
+    "occasion": "Everyday comfort",
+    "fabric": "Lace styling concept",
+    "img": "bu-newproduct-lace-collection-vanity.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "stock": 10
+  }
+]
